@@ -1,10 +1,10 @@
-# Riding Partners (UNOFFICIAL)
+# Riding Partners: Reforged (UNOFFICIAL)
 
-An unofficial Fabric port of Riding Partners for Minecraft Java 1.21.1. It carries the shared-horse riding feature from the 1.20.1 Riding Partners: Reforged source to 1.21.1.
+An unofficial Fabric port of the 1.20.1 Riding Partners: Reforged project for Minecraft Java 1.21.1. This port is distinct from Jeryn's separate Riding Partners project, which has a Minecraft 1.21 release.
 
 ## Features
 
-- Two players can ride the same horse.
+- Two players can ride the same standard Horse.
 - The front rider controls the horse; the second rider sits behind.
 - To exchange roles, dismount and mount again in the desired order.
 
@@ -23,13 +23,13 @@ Run `./gradlew :fabric:build --no-daemon` on macOS/Linux, or `gradlew.bat :fabri
 
 ## Attribution, license, and modifications
 
-This port follows the Minecraft 1.20.1 source published as Riding Partners: Reforged by LirxOwO. Its public source is [xiaoliziawa/HorseRider](https://github.com/xiaoliziawa/HorseRider), whose Fabric metadata credits Suff99. The 1.20.1 project is listed on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/riding-partners-reforged) and [Modrinth](https://modrinth.com/mod/riding-partnersreforged).
+This port follows the Minecraft 1.20.1 source published as Riding Partners: Reforged by LirxOwO. Its public source is [xiaoliziawa/HorseRider](https://github.com/xiaoliziawa/HorseRider), whose Fabric metadata credits Suff99. The 1.20.1 project is listed on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/riding-partners-reforged) and [Modrinth](https://modrinth.com/mod/riding-partnersreforged). This is not Jeryn's separate [Riding Partners project](https://www.curseforge.com/minecraft/mc-mods/riding-partners), which has a Minecraft 1.21 release.
 
 The port source is available at [JustHari01/Riding-Partners-1.21.1-Fabric-Port](https://github.com/JustHari01/Riding-Partners-1.21.1-Fabric-Port). This project is not affiliated with or endorsed by the original authors.
 
 The upstream repository contains the GPL version 3 license text, and the public Modrinth and CurseForge listings identify Riding Partners: Reforged as GPL-3.0-only/GPLv3. This port retains GPL-3.0-only; see [LICENSE](LICENSE). The upstream Fabric metadata also contains an LGPLv3 label; this port follows the included license text and the public release listings for Riding Partners: Reforged.
 
-Modification notice: JustHari01 modified this work on 2026-12-12 for Minecraft 1.21.1 and Fabric. The port updates the Java target and Fabric metadata, removes the Forge module and unused runtime dependency, allows one additional player on a standard horse while retaining vanilla interaction checks, and offsets the rear rider after vanilla positions both passengers. Modified source files include notices where their formats allow them; this README records the modifications to JSON metadata/configuration files.
+Modification notice: JustHari01 modified this work on 2026-12-12 for Minecraft 1.21.1 and Fabric. The port updates the Java target and Fabric metadata, removes the Forge module and unused runtime dependency, allows one additional player on a standard Horse while retaining vanilla interaction checks, and offsets the rear rider after vanilla positions both passengers. Modified source files include notices where their formats allow them; this README records the modifications to JSON metadata/configuration files. On 2026-12-13, the project title and metadata were clarified to preserve the Reforged lineage and distinguish this port from the separate 1.21 project.
 
 ## Verification status
 

@@ -1,8 +1,8 @@
 # CurseForge listing draft
 
-**Project name:** Riding Partners (UNOFFICIAL)
+**Project name:** Riding Partners: Reforged (UNOFFICIAL)
 
-**Summary:** An unofficial Fabric 1.21.1 port that lets two players share a horse, with one rider steering and the other seated behind.
+**Summary:** An unofficial Fabric port of Riding Partners: Reforged for Minecraft 1.21.1. Two players can share a standard Horse, with one rider steering and the other seated behind.
 
 | Field | Value |
 |---|---|
@@ -15,11 +15,11 @@
 
 ## Description
 
-Ride together with Riding Partners (UNOFFICIAL), a Fabric port for Minecraft Java Edition 1.21.1. Two players can share a horse: the front rider controls its movement while the second player sits behind. To change positions, dismount and mount again in the desired order.
+Ride together with Riding Partners: Reforged (UNOFFICIAL), a Fabric port for Minecraft Java Edition 1.21.1. Two players can share a standard Horse: the front rider controls its movement while the second player sits behind. To change positions, dismount and mount again in the desired order.
 
 Requires Minecraft 1.21.1, Java 21 or newer, Fabric Loader 0.16.14 or newer, and Fabric API. Install the mod and Fabric API on both the client and server.
 
-This community port follows the GPL-3.0-only license. Riding Partners: Reforged for Minecraft 1.20.1 was published by LirxOwO; its source metadata credits Suff99. The public source for this port is linked above. This project is not affiliated with or endorsed by the upstream authors.
+This community port follows the GPL-3.0-only license. Riding Partners: Reforged for Minecraft 1.20.1 was published by LirxOwO; its source repository is xiaoliziawa/HorseRider and its Fabric metadata credits Suff99. This port follows that separate Reforged lineage, not Jeryn's similarly named Riding Partners project. The public source for this port is linked above. This project is not affiliated with or endorsed by the upstream authors.
 
 Build verification passes locally. Gameplay testing in a Minecraft client and server has not been completed.
 

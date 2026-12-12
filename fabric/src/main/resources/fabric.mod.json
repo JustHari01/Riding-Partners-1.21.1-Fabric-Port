@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "riding_partners",
   "version": "${version}",
-  "name": "Riding Partners (UNOFFICIAL)",
-  "description": "An unofficial Fabric port of Riding Partners for Minecraft 1.21.1, adapted by JustHari01 on 2026-12-12.",
+  "name": "Riding Partners: Reforged (UNOFFICIAL)",
+  "description": "An unofficial Fabric port of Riding Partners: Reforged for Minecraft 1.21.1, adapted by JustHari01 on 2026-12-12.",
   "authors": [
     "JustHari01",
     "LirxOwO",
