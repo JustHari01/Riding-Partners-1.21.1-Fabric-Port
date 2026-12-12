@@ -1,3 +1,4 @@
+// Modified by JustHari01 on 2026-12-12 for the unofficial Minecraft 1.21.1 Fabric port.
 pluginManagement {
     repositories {
         maven { url "https://maven.fabricmc.net/" }
@@ -9,6 +10,5 @@ pluginManagement {
 
 include("common")
 include("fabric")
-include("forge")
 
 rootProject.name = "riding_partners"
