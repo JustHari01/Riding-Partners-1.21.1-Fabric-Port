@@ -4,9 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "MixinAbstractHorse",
-    "MixinEntity",
-    "MixinHorse",
-    "AbstractHorseAccessor"
+    "MixinEntity"
   ],
   "injectors": {
     "defaultRequire": 1

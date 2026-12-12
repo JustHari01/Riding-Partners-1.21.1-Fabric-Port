@@ -17,7 +17,7 @@
 
 Ride together with Riding Partners (UNOFFICIAL), a Fabric port for Minecraft Java Edition 1.21.1. Two players can share a horse: the front rider controls its movement while the second player sits behind. To change positions, dismount and mount again in the desired order.
 
-Requires Minecraft 1.21.1, Java 21 or newer, Fabric Loader 0.16.14 or newer, Fabric API, and Architectury API 13.0.8 or newer. Install the mod and its required dependencies on both the client and server.
+Requires Minecraft 1.21.1, Java 21 or newer, Fabric Loader 0.16.14 or newer, and Fabric API. Install the mod and Fabric API on both the client and server.
 
 This community port follows the GPL-3.0-only license. Riding Partners: Reforged for Minecraft 1.20.1 was published by LirxOwO; its source metadata credits Suff99. The public source for this port is linked above. This project is not affiliated with or endorsed by the upstream authors.
 

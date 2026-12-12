@@ -14,7 +14,6 @@ An unofficial Fabric port of Riding Partners for Minecraft Java 1.21.1. It carri
 - Java 21 or newer
 - Fabric Loader 0.16.14 or newer
 - Fabric API
-- Architectury API 13.0.8 or newer for Minecraft 1.21.1
 
 Install the mod and its required dependencies on the client and server.
 
@@ -30,7 +29,7 @@ The port source is available at [JustHari01/Riding-Partners-1.21.1-Fabric-Port](
 
 The upstream repository contains the GPL version 3 license text, and the public Modrinth and CurseForge listings identify Riding Partners: Reforged as GPL-3.0-only/GPLv3. This port retains GPL-3.0-only; see [LICENSE](LICENSE). The upstream Fabric metadata also contains an LGPLv3 label; this port follows the included license text and the public release listings for Riding Partners: Reforged.
 
-Modification notice: JustHari01 modified this work on 2026-12-12 for Minecraft 1.21.1 and Fabric. The port updates the Java target and Fabric metadata, removes the Forge module from this Fabric-only distribution, adapts rear-seat positioning to the 1.21.1 passenger attachment API, and fixes the horse passenger-capacity check to inspect the vehicle. Modified source files include notices where their formats allow them; this README records the modifications to JSON metadata/configuration files.
+Modification notice: JustHari01 modified this work on 2026-12-12 for Minecraft 1.21.1 and Fabric. The port updates the Java target and Fabric metadata, removes the Forge module and unused runtime dependency, allows one additional player on a standard horse while retaining vanilla interaction checks, and offsets the rear rider after vanilla positions both passengers. Modified source files include notices where their formats allow them; this README records the modifications to JSON metadata/configuration files.
 
 ## Verification status
 

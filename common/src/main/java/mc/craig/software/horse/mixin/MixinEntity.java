@@ -5,7 +5,8 @@
 package mc.craig.software.horse.mixin;
 
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.animal.horse.AbstractHorse;
+import net.minecraft.world.entity.animal.horse.Horse;
+import net.minecraft.world.entity.player.Player;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -17,8 +18,12 @@ public class MixinEntity {
     @Inject(at = @At("HEAD"), method = "canAddPassenger(Lnet/minecraft/world/entity/Entity;)Z", cancellable = true)
     protected void canAddPassenger(Entity entity, CallbackInfoReturnable<Boolean> cir) {
         Entity vehicle = (Entity) (Object) this;
-        if (vehicle instanceof AbstractHorse abstractHorse) {
-            cir.setReturnValue(abstractHorse.getPassengers().size() < 2);
+        if (vehicle instanceof Horse horse
+            && entity instanceof Player incomingPlayer
+            && horse.getPassengers().size() == 1
+            && horse.getPassengers().get(0) instanceof Player firstPlayer
+            && firstPlayer != incomingPlayer) {
+            cir.setReturnValue(true);
         }
     }
 
